@@ -9,6 +9,7 @@ import { duration, easeOut, focusRing } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 import { useLenis } from "@/hooks/use-lenis";
 import { MagneticButton } from "@/components/magnetic-button";
+import { AddToChromeButton } from "@/components/chrome/add-to-chrome-button";
 
 export function Navbar() {
   const reduce = useReducedMotion();
@@ -126,10 +127,17 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          {/* Logo only between 1024 and 1280px, where the centred nav leaves no room for the text. */}
+          <AddToChromeButton
+            variant="ink"
+            logoSize={18}
+            labelClassName="lg:max-xl:sr-only"
+            className="hidden h-11 px-5 text-sm sm:inline-flex lg:max-xl:w-11 lg:max-xl:px-0"
+          />
           <MagneticButton
             href={discordInviteUrl}
             external
-            className="hidden h-11 px-6 text-sm sm:inline-flex"
+            className="hidden h-11 px-6 text-sm whitespace-nowrap sm:inline-flex"
           >
             Join Discord
           </MagneticButton>
@@ -195,11 +203,17 @@ export function Navbar() {
                     {link.label}
                   </a>
                 ))}
+                <AddToChromeButton
+                  variant="ink"
+                  logoSize={20}
+                  onNavigate={() => setOpen(false)}
+                  className="mt-4 h-12 px-10 text-[15px]"
+                />
                 <MagneticButton
                   href={discordInviteUrl}
                   external
                   onClick={() => setOpen(false)}
-                  className="mt-4 h-12 px-10 text-[15px]"
+                  className="h-12 px-10 text-[15px]"
                 >
                   Join Discord
                 </MagneticButton>

@@ -90,7 +90,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: duration.base, delay: 0.05, ease: easeOut }}
         >
-          Will be available on iOS and Android
+          Will be available on iOS, Android, and Chrome
         </motion.p>
 
         <h1

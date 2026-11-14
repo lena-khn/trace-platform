@@ -10,7 +10,7 @@ type MagneticButtonProps = {
   /** Opens the link in a new tab when true. */
   external?: boolean;
   type?: "button" | "submit";
-  variant?: "lilac" | "white";
+  variant?: "lilac" | "white" | "ink";
   className?: string;
   children: React.ReactNode;
   onClick?: React.MouseEventHandler<HTMLAnchorElement | HTMLButtonElement>;
@@ -19,6 +19,8 @@ type MagneticButtonProps = {
 const variants = {
   lilac: "bg-lilac text-ink",
   white: "bg-paper text-ink",
+  // Dark pill, the same surface as the nav and the waitlist field.
+  ink: "bg-ink-soft text-white transition-colors hover:bg-[#242424]",
 };
 
 /** Scale plus a slight pull toward the pointer. Motion stays on transform. */

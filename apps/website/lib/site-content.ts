@@ -84,6 +84,10 @@ export const faqs = [
     a: "Unlimited starts with 14 days free. Cancel before it ends and you won't be charged.",
   },
   {
+    q: "Is Trace available as a Chrome extension?",
+    a: "Yes. Trace for Chrome shows your monthly subscription spending, the next 30 days of payments, and your subscription list from the toolbar or the side panel. Sign in with the same Google account as the app and your subscriptions stay in sync.",
+  },
+  {
     q: "Can I switch between monthly and yearly?",
     a: "Yes. Monthly is $4.99. You can move to yearly, or back, whenever you want.",
   },
@@ -96,6 +100,7 @@ export const footerColumns = [
       { href: "/#features", label: "Features" },
       { href: "/#pricing", label: "Pricing" },
       { href: "/#faq", label: "FAQ" },
+      { href: "/chrome-extension", label: "Chrome Extension" },
     ],
   },
   {
